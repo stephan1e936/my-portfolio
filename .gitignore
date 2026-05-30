@@ -1,0 +1,16 @@
+# macOS 系统文件
+.DS_Store
+
+# Claude Code 内部文件
+.claude/
+
+# 未使用的原始素材（hero.jpg 已独立使用）
+assets/生活照1.png
+assets/生活照2.png
+assets/生活照3.png
+assets/生活照4.jpg
+
+# 无关文件
+bean-1.png
+bean-2.jpg
+claude-code-prompts.md
